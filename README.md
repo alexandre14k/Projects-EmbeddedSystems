@@ -2,7 +2,7 @@
 All related embedded systems projects listed in one place
 
 
-> lp1k-python-ide : [link](https://github.com/alexandre14k/lp1k-python-ide) <br>
+> LP1K-python-ide : [link](https://github.com/alexandre14k/LP1K-python-ide) <br>
 
 > LPC1115-rust-blinky : [link](https://github.com/alexandre14k/LPC1115-rust-blinky) <br>
 
